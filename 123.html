@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>練習題-Bootstrap格線系統</title>
+	<!--Bootstrap 核心CSS檔案-->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css"> 	
+	<!--*請增加Bootstrap核心JavaScript檔案(bootstrap.bundle.min.js)-->
+	<script src="bootstrap/js/.."></script>	
+	<style> 
+	  div[class|="col"] {background-color:#EBDEF0; border:0.5px solid purple}
+	</style>
+  </head> 
+  <body>
+    <div class="container">
+	    <!--提示，「頁首<header>、頁尾<footer>」各為一列、「導覽<nav>、內容區<article>、側邊欄<aside>」皆為同一列，
+		    各列皆有3個方法(class)，ex) class="col-12 col-sm-12 col-md-12" 。--> 
+		  <div class="row">
+        <div class="col-12 col-sm-12 col-md-12">
+          <header>
+            <h1>頁首</h1>
+          </header>
+		    </div>
+		  </div>
+    <div class="row">
+      <div class="col-12 col-12 col-2 ">
+        <nav>
+          <h1>導覽</h1>
+        </nav>
+      </div>
+    </div>
+      <div class="col-12 col-8 col-4">
+      <article>
+        <h1>內容區</h1>
+      </article>
+    </div>
+    <div class="col-12 col-4 col-4">
+      <aside>
+        <h1>側邊欄</h1>
+      </aside>
+    </div>
+    </div>
+    <div class="row">
+      <div class="col-12 col-12 col-12">
+        <tooter>
+          <h1>頁尾</h1>
+        </tooter>
+
+      </div>
+
+    </div>
+  </body>
+		<!--以下繼續..--> 		
+    
+  
+</html>
